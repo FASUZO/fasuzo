@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/FASUZO-is%20good-da282a" />
-
-# Hi，我是忬洲（FASUZO）👋
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=DA282A&center=true&vCenter=true&width=600&lines=%E8%87%AA%E5%BB%BA%E6%9C%8D%E5%8A%A1+%C2%B7+%E7%A1%AC%E4%BB%B6%E6%8D%A3%E9%BC%93+%C2%B7+%E5%B7%A5%E5%85%B7%E9%80%A0%E8%BD%AE%E5%AD%90;%E6%8A%8A%E7%94%9F%E6%B4%BB%E9%87%8C%E7%9A%84%E5%B0%8F%E7%97%9B%E7%82%B9%EF%BC%8C%E5%86%99%E6%88%90%E8%83%BD%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7" alt="Typing SVG" />
 
 </div>
