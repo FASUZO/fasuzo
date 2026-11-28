@@ -47,7 +47,6 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=fasuzo&theme=radical&hide_border=true&locale=zh_Hans" />
-  <img src="https://streak-stats.demolab.com?user=fasuzo&theme=default&hide_border=true&locale=zh_Hans" alt="GitHub Streak" />
 </picture>
 
 <br/>
