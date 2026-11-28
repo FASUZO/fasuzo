@@ -54,7 +54,6 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=fasuzo&theme=radical&hide_border=true&area=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fasuzo&theme=github&hide_border=true&area=true" alt="Activity Graph" />
 </picture>
 
 </div>
